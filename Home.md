@@ -1,4 +1,4 @@
-Welcome to the TI4_map_generator_bot wiki!
+# Welcome to the TI4_map_generator_bot wiki! # 
 
 ## How the bot is hosted ## 
 
