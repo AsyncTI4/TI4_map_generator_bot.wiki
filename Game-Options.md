@@ -46,3 +46,10 @@ While all of the components are in the bot, this Game Option does not currently 
 ![MiltyMod](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/c2c8fc43-5d8b-47a6-8ce5-6af196fd92db)
 
 
+## Ignis Aurora
+![IgnisAurora](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/3f55e042-7b1a-4937-be28-bafd52d89105)
+
+
+
+
+
