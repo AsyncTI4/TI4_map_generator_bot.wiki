@@ -18,7 +18,7 @@ To activate:
 More information and a full reference can be found on [Fandom Discordant Stars Wiki](https://twilight-imperium.fandom.com/wiki/Discordant_Stars_Expansion_(UNOFFICIAL)) 
 
 ## Absol Mode
-This variant will include new components and edits to the game created by absol. The full mode will enable all content, but the individual components can also be selected for any game if you don't want the full mod. Link to reference doc coming soon.
+This variant will include new components and edits to the game created by absol. The full mode will enable all content, but the individual components can also be selected for any game if you don't want the full mod. Link to reference doc coming soon. to turn on the full mod use: /game setup absol_mode:True
 
 ## Fog of War
 A very unique experience that is well adapted to the Async environment. This game requires a Game Master (GM) and is played with limited vision of the map and limited communication between players. These games are hosted on their own channel in Discord [Async TI4, Fog of War Chapter](https://discord.gg/vq4ze37vDv)
