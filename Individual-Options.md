@@ -13,6 +13,19 @@ A new deck of Action Cards created by Will that includes several revisions and e
 ### Project Pi AC's
 The Action Card deck designed for Project Pi by HolyTispoon. Information can be found on the full reference sheet [here](https://docs.google.com/spreadsheets/d/1QeuohBVPtFz5NVRxmKVqxIwS6dbzo7z__NU0HWWSSy4/edit#gid=1644753506).
 
+### Asteroid's Actions
+
+
+### MiltyMod Action Cards
+![MiltyMod](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/945ac3a7-d19d-4c68-a1b2-9a5a547a7b6c)
+
+
+### Discordant Stars (*Now Uncharted Space)
+![USpace-removebg-preview](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/fd0c9696-1136-4f96-9a79-dd1fa1bb5056)
+
+
+
+
 ## Strategy Cards
 To use: /game set_deck strategy_card_set:(select option)
 
