@@ -21,4 +21,7 @@ More information and a full reference can be found on [Fandom Discordant Stars W
 This variant will include new components and edits to the game created by absol. The full mode will enable all content, but the individual components can also be selected for any game if you don't want the full mod. Link to reference doc coming soon.
 
 ## Fog of War
-A very unique experience that is well adapted to the Async environment. This game requires a Game Master (GM) and is played with limited vision of the map and limited communication between players. These games are hosted on their own channel in Discord (https://discord.gg/vq4ze37vDv)
+A very unique experience that is well adapted to the Async environment. This game requires a Game Master (GM) and is played with limited vision of the map and limited communication between players. These games are hosted on their own channel in Discord [Async TI4, Fog of War Chapter](https://discord.gg/vq4ze37vDv)
+
+## Franken
+Want to play a game where you make up your very own faction as you go? Franken mod might be for you. During a Franken Draft you choose "draftable" components of TI4 factions to piece together your very own threat to the galaxy. Find out more in the [lets-talk-about-franken](https://discordapp.com/channels/943410040369479690/1164480904148824074) thread on the main hub.
