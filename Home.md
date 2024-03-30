@@ -1,5 +1,5 @@
 
-![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/7f2aec80-4ce7-4d04-9ad6-4e50aed9a0d8)
+`* * ![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/7f2aec80-4ce7-4d04-9ad6-4e50aed9a0d8)`
 
 
 # Welcome to the TI4 Async Wiki! # 
