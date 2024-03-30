@@ -40,7 +40,7 @@ Want to play a game where you make up your very own faction as you go? Franken m
 ![pi_pi_solid_white_black](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/485934eb-d20b-429e-9192-7fe1c622d5f7)
 
 
-While all of the components are in the bot, this Game Option does not currently have a quick setup feature, you will need to use the command and set each deck to Project Pi
+While all of the components are in the bot, this Game Option does not currently have a quick setup feature, you will need to use the command and set each deck to Project Pi. See the full source doc of all the updates [here](https://docs.google.com/spreadsheets/d/1QeuohBVPtFz5NVRxmKVqxIwS6dbzo7z__NU0HWWSSy4/edit#gid=1644753506). Credit HolyTispoon.
 
 ## Milty Mod
 ![MiltyMod](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/c2c8fc43-5d8b-47a6-8ce5-6af196fd92db)
@@ -48,6 +48,8 @@ While all of the components are in the bot, this Game Option does not currently 
 
 ## Ignis Aurora
 ![IgnisAurora](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/3f55e042-7b1a-4937-be28-bafd52d89105)
+
+While all of the components are in the bot, this Game Option does not currently have a quick setup feature, you will need to use the command and set each deck to Project Pi. See the full source doc of all the updates [here](https://docs.google.com/spreadsheets/d/1RUM5dMXwuhP1OmUUuUf_kP-RoKbkq5ox3WoYCvkXmKk/edit#gid=443556315). Credit Baldrick.
 
 
 
