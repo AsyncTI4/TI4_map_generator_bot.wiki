@@ -25,3 +25,10 @@ A very unique experience that is well adapted to the Async environment. This gam
 
 ## Franken
 Want to play a game where you make up your very own faction as you go? Franken mod might be for you. During a Franken Draft you choose "draftable" components of TI4 factions to piece together your very own threat to the galaxy. Find out more in the [lets-talk-about-franken](https://discordapp.com/channels/943410040369479690/1164480904148824074) thread on the main hub.
+
+## Project Pi
+
+
+## Milty Mod
+
+
