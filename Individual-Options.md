@@ -34,11 +34,11 @@ To use: /game set_deck strategy_card_set:(select option)
 
 ### Tipoon's Tribunal
 
-###Tispoon Ten
+### Tispoon Ten
 
-###Milty Mod
+### Milty Mod
 
-###Project Pi
+### Project Pi
 
 
 ## Tech Decks
