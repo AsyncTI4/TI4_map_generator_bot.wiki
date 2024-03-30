@@ -1,10 +1,13 @@
 # Welcome to the TI4_map_generator_bot wiki! # 
 
-## How the bot is hosted ## 
+## Welcome to Async TI4 on Discord, a volunteer-based community to play FFG Twilight Imperium 4 and Homebrew in an asynchronous environment.
 
+Be sure to check out all of the great information about how to play, how to set up games, and even how to customize your games with all of the Homebrew Content that is available on Async.
 
+When setting up a new game in the Async Environment the default is to a 6 player, 10 Victory Point game using the TI4 Components/Cards found in the Base/POK/Codex, But Async offers many homebrew/variant options that can be elected during the setup to customize the game to the table's desire.
 
-## How changes are deployed ## 
+### How to play on Async Discord
+Async TI4 on Discord is a truly unique way to play and experience Twighlight Imperium. Many volunteers have come together to develop and maintain a one-of-a-kind bot to help you play in this environment. Check out the information and reference material about this here: [How to Play](https://github.com/JLBeck13/TI4_map_generator_bot/wiki/How-to-Play)
 
 
 
