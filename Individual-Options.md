@@ -11,6 +11,8 @@ To use: /game set_deck ac_deck:(select option)
 A new deck of Action Cards created by Will that includes several revisions and entirely new cards to change up your game experience. Find out more on these [here](https://docs.google.com/spreadsheets/d/1AapgrSMRePEgKOXffhkCqHU_8_SBiV5ONxiA3cjBt-Y/edit#gid=1414844039) and [here](https://imgur.com/nopmMgn).
 
 ### Project Pi AC's
+![pi_pi_solid_white_black](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/b1142a4b-92a2-442a-b262-7bb9bdfa2053)
+
 The Action Card deck designed for Project Pi by HolyTispoon. Information can be found on the full reference sheet [here](https://docs.google.com/spreadsheets/d/1QeuohBVPtFz5NVRxmKVqxIwS6dbzo7z__NU0HWWSSy4/edit#gid=1644753506).
 
 ### Asteroid's Actions
