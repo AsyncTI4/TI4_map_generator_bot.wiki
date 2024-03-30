@@ -1,4 +1,4 @@
-# Welcome to the TI4_map_generator_bot wiki! # 
+# Welcome to the TI4 Async Wiki! # 
 
 # **Please note this is currently under construction and is a work in progress as we continue to update this information for the community, check back for more content as we progress!**
 
