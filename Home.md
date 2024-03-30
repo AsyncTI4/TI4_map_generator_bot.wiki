@@ -1,3 +1,7 @@
+
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/7f2aec80-4ce7-4d04-9ad6-4e50aed9a0d8)
+
+
 # Welcome to the TI4 Async Wiki! # 
 
 # **Please note this is currently under construction and is a work in progress as we continue to update this information for the community, check back for more content as we progress!**
