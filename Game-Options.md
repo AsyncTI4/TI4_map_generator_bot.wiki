@@ -22,7 +22,7 @@ To activate:
 More information and a full reference can be found on [Fandom Discordant Stars Wiki](https://twilight-imperium.fandom.com/wiki/Discordant_Stars_Expansion_(UNOFFICIAL)) 
 
 ## Absol Mode
-![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/c6887d25-f77f-4efc-87d6-00d827afdd93)
+![Absol](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/1d263494-d9ea-4ca2-b8ed-28dbaa7893c2)
 
 This variant will include new components and edits to the game created by absol. The full mode will enable all content, but the individual components can also be selected for any game if you don't want the full mod. Link to reference doc coming soon. to turn on the full mod use: /game setup absol_mode:True
 
