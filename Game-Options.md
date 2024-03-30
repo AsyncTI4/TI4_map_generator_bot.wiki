@@ -37,6 +37,8 @@ A very unique experience that is well adapted to the Async environment. This gam
 Want to play a game where you make up your very own faction as you go? Franken mod might be for you. During a Franken Draft you choose "draftable" components of TI4 factions to piece together your very own threat to the galaxy. Find out more in the [lets-talk-about-franken](https://discordapp.com/channels/943410040369479690/1164480904148824074) thread on the main hub.
 
 ## Project Pi
+![pi_pi_solid_white_black](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/485934eb-d20b-429e-9192-7fe1c622d5f7)
+
 
 While all of the components are in the bot, this Game Option does not currently have a quick setup feature, you will need to use the command and set each deck to Project Pi
 
