@@ -9,7 +9,9 @@ When setting up a new game in the Async Environment the default is to a 6 player
 ### How to play on Async Discord
 Async TI4 on Discord is a truly unique way to play and experience Twighlight Imperium. Many volunteers have come together to develop and maintain a one-of-a-kind bot to help you play in this environment. Check out the information and reference material about this here: [How to Play](https://github.com/AsyncTI4/TI4_map_generator_bot/wiki/How-to-Play)
 
-### There are several different option of play that are available in the Async Bot that can be fully utilized during the Game Setup step, these will be full game options that will include all the content/components of that option. These can be found on the [Game Options](https://github.com/AsyncTI4/TI4_map_generator_bot/wiki/Game-Options) page.
+### Game Options
+
+There are several different option of play that are available in the Async Bot that can be fully utilized during the Game Setup step, these will be full game options that will include all the content/components of that option. These can be found on the [Game Options](https://github.com/AsyncTI4/TI4_map_generator_bot/wiki/Game-Options) page.
 
 
 
