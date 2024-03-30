@@ -13,7 +13,7 @@ This is the default setting for a new game on the Async Servers, this version in
 More information and a full reference can be found for the above on [Fandom TI4 Wiki](https://twilight-imperium.fandom.com/wiki/Twilight_Imperium_Wiki)
 
 ## Discordant Stars
-![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/5bec4a45-a208-4df7-be5c-7dd864044636)
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/6a5f40e2-732e-4393-9a0c-8442ac084b27)
 
 The full up to date fan expansion that includes 34 new play-tested factions, as well as other Homebrew components for a new play experience.
 To activate:
@@ -22,7 +22,7 @@ To activate:
 More information and a full reference can be found on [Fandom Discordant Stars Wiki](https://twilight-imperium.fandom.com/wiki/Discordant_Stars_Expansion_(UNOFFICIAL)) 
 
 ## Absol Mode
-![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/70fe8bd6-e610-4023-bccc-0a5e067ce41b)
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/c6887d25-f77f-4efc-87d6-00d827afdd93)
 
 This variant will include new components and edits to the game created by absol. The full mode will enable all content, but the individual components can also be selected for any game if you don't want the full mod. Link to reference doc coming soon. to turn on the full mod use: /game setup absol_mode:True
 
