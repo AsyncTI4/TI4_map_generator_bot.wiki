@@ -1,6 +1,6 @@
 # Welcome to the TI4_map_generator_bot wiki! # 
 
-#Please note this is currently under construction and is a work in progress as we continue to update this information for the community, check back for more content as we progress!
+# **Please note this is currently under construction and is a work in progress as we continue to update this information for the community, check back for more content as we progress!**
 
 ## Welcome to Async TI4 on Discord, a volunteer-based community to play FFG Twilight Imperium 4 and Homebrew in an asynchronous environment.
 
