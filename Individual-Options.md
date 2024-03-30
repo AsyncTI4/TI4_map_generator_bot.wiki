@@ -3,6 +3,7 @@
 While there are full modes currently available found at [Game Options](https://github.com/AsyncTI4/TI4_map_generator_bot/wiki/Game-Options), there are many different components you can select individually in the bot.
 
 ## Action Card Decks
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/f4cd7b6d-781b-4592-ae84-45309c97b490)
 To use: /game set_deck ac_deck:(select option)
 
 ### AC Deck 2 
@@ -26,6 +27,7 @@ Note these are still listed as Discordant Stars in the Option currently
 
 
 ## Strategy Cards
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/3370836f-266a-4e93-a0e0-3d9324384000)
 To use: /game set_deck strategy_card_set:(select option)
 
 ### Ignis Auroura
@@ -42,6 +44,7 @@ To use: /game set_deck strategy_card_set:(select option)
 
 
 ## Tech Decks
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/0442208d-464b-44c9-84d1-3d547c27d46b)
 To use: /game set_deck technology_deck:(select option)
 
 ### MiltyMod Techs
@@ -56,6 +59,7 @@ To use: /game set_deck technology_deck:(select option)
 
 
 ## Agenda Decks
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/af3579ec-2834-49c2-a6bd-f48172b69d97)
 To use: /game set_deck agenda_deck:(select option)
 
 ### Project Pi Agends
@@ -73,7 +77,9 @@ To use: /game set_deck agenda_deck:(select option)
 
 
 ## Explore & Relic Decks
-Exploration to use: /game set_deck exploration_decks:(select option)
+
+![frontier back](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/eaa9c827-c825-4cce-b917-cf23276e934c)
+to use: /game set_deck exploration_decks:(select option)
 
 ### Asteroid's Exploration
 
@@ -81,7 +87,9 @@ Exploration to use: /game set_deck exploration_decks:(select option)
 
 ### Project Pi Explores
 
-Relics to use: /game set_deck relic_deck:(select option)
+
+![relic back](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/aa4bfa58-b809-4cd7-9db3-c82a44e61b2f)
+to use: /game set_deck relic_deck:(select option)
 
 ### Discordant Stars (Uncharted Space) Relic Deck
 
@@ -92,6 +100,7 @@ Relics to use: /game set_deck relic_deck:(select option)
 ### Project Pi Relics
 
 ## Objectives
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/7d42dc70-cad9-44f0-a9dc-3461e42fda96)
 Stage 1 to use: /game set_deck s1_public_deck:(select option)
 
 ### Project Pi Stage 1 Deck
@@ -100,6 +109,7 @@ Stage 1 to use: /game set_deck s1_public_deck:(select option)
 
 ### MiltyMod State 1 deck
 
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/1e649375-eee1-447e-b834-12c8ed80f0ac)
 Stage 2 to use: /game set_deck s2_public_deck:(select option)
 
 ### Project Pi Stage 2 Deck
@@ -108,6 +118,7 @@ Stage 2 to use: /game set_deck s2_public_deck:(select option)
 
 ### MiltyMod State 2 deck
 
+![image](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/8f0e0677-4407-45be-8943-4d03de028ffe)
 Secrets to use: /game set_deck so_deck:(select option)
 
 ### Project Pi Secret Objective Deck
