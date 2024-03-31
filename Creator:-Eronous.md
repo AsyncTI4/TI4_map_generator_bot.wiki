@@ -1,4 +1,4 @@
-# Erounous
+# Eronous
 ![eronous](https://github.com/AsyncTI4/TI4_map_generator_bot/assets/139663702/3cdfb890-b17f-4614-99fb-28382508ad1c)
 
 
